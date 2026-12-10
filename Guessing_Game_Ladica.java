@@ -15,7 +15,7 @@ public class Guessing_Game_Ladica {
 
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        int secret = (int) (Math.random() * 20) + 1
+        int secret = (int) (Math.random() * 20) + 1;
 
         int[] guesses = new int[5];
         int tries = 0;
